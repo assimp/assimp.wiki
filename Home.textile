@@ -1,1 +1,5 @@
-Welcome to the assimp wiki!
+In this repository, you can find an inofficial Git clone of the "Assimp":http://assimp.sourceforge.net SVN repository hosted "at Sourceforge":https://assimp.svn.sourceforge.net/svnroot/assimp/. It is read-only, the latest commits are pulled in from SVN every 15 minutes.
+
+The clone was created to enable Git users to hack on Assimp right away using their favourite SCM without having to import the complete SVN history themselves. If you want to use it as base for your local modifications, just use:
+
+bc. git clone git://github.com/assimp/assimp.git
