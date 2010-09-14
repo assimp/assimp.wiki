@@ -3,3 +3,8 @@ In this repository, you can find an inofficial Git clone of the "Assimp":http://
 The clone was created to enable Git users to hack on Assimp right away using their favourite SCM without having to import the complete SVN history themselves. If you want to use it as base for your local modifications, just use:
 
 bc. git clone git://github.com/assimp/assimp.git
+
+If you have commiting rights in the Assimp SVN repository and want to submit your local commits back to SVN, you might want to set up git-svn like this:
+
+bc. git svn init -s https://assimp.svn.sourceforge.net/svnroot/assimp
+git update-ref refs/remotes/trunk refs/remotes/origin/HEAD
