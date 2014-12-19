@@ -3,9 +3,11 @@ ToDo!
 ### I only need one loader, not the whole bunch
 ToDo!
 ### Optimize the size of the library
-At first you can strip the exported symbols: 
-`cmake CMakelists.txt -DASSIMP_BUILD_NO_EXPORT`
+At first you can strip the exported symbols:
+>`cmake CMakelists.txt -DASSIMP_BUILD_NO_EXPORT`
+
 You can also disable all loader which are not in use for you by adding
-`cmake CMakelists.txt -DASSIMP_BUILD_NO_X_IMPORTER 
+>`cmake CMakelists.txt -DASSIMP_BUILD_NO_X_IMPORTER 
+
 for each not used importer.
 You can also set the optimization for size and speed.
