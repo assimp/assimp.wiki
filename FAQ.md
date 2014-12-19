@@ -1,5 +1,7 @@
 ### How to build the library from source
-ToDo!
+Asset Importer Library is using cmake to create project files. You can download it here: [CMake homepage](http://www.cmake.org/)
+After installing it open a shell and change into the root-folder of the asset importer lib repository.. Now enter the following command:
+>`cmake CMakeLists.txt -G <Name for your build environment>`
 ### I only need one loader, not the whole bunch
 ToDo!
 ### Optimize the size of the library
