@@ -1,3 +1,6 @@
 ### How to build the library from source
 ### I only need one loader, not the whole bunch
 ### Optimize the size of the library
+At first you can strip the exported symbols: Disabled export (-DASSIMP_BUILD_NO_EXPORT)
+You can also disable all loader which are not in use for you by adding -DASSIMP_BUILD_NO_X_IMPORTER for each not used importer.
+You can also set the optimization for size and speed.
