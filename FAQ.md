@@ -1,3 +1,8 @@
+### How to get the source
+The repository of the Asset-Impoter-Library is hosted on (Github)[http://github.com/assimp]
+You need a git client for your supported platform. Clone the repository is easy:
+>`git clone https://github.com/assimp/assimp.git
+
 ### How to build the library from source
 Asset Importer Library is using cmake to create project files. You can download it here: [CMake homepage](http://www.cmake.org/)
 After installing it open a shell and change into the root-folder of the asset importer lib repository.. Now enter the following command:
