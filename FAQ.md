@@ -6,7 +6,7 @@ After installing it open a shell and change into the root-folder of the asset im
 If you want to know which build environment can be used on your platform just type 
 >`cmake` 
 
-in you console. It will show you a list will all supported build environment generators for your platform. YOu can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
+in you console. It will show you a list will all supported build environment generators for your platform. You can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
 ### I only need one loader, not the whole bunch
 ToDo!
 ### Optimize the size of the library
