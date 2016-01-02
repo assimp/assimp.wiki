@@ -1,7 +1,7 @@
 ### Why naming Asset-Importer-Library assimp?
 The founder-members of the Asset-Importer-Library are germans and we thought, that assimp is a nice shortcut. After some months we sa we were wrong :-).
 ### How to get the source
-The repository of the Asset-Impoter-Library is hosted on (Github)[http://github.com/assimp]
+The repository of the Asset-Impoter-Library is hosted on [Github](http://github.com/assimp)
 You need a git client for your supported platform. Clone the repository is easy:
 >`git clone https://github.com/assimp/assimp.git
 
