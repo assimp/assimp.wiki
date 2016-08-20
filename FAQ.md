@@ -1,8 +1,8 @@
 ### Why naming Asset-Importer-Library assimp?
-The founder-members of the Asset-Importer-Library are germans and we thought, that assimp is a nice shortcut. After some months we sa we were wrong :-).
+The founder-members of the Asset-Importer-Library are Germans and we thought that assimp was a nice shortcut. After some months we saw we were wrong :-).
 ### How to get the source
-The repository of the Asset-Impoter-Library is hosted on [Github](http://github.com/assimp)
-You need a git client for your supported platform. Clone the repository is easy:
+The repository of the Asset-Importer-Library is hosted on [Github](http://github.com/assimp).
+You need a git client for your supported platform. Cloning the repository is easy:
 >`git clone https://github.com/assimp/assimp.git`
 
 ### How to build the library from source
@@ -13,7 +13,7 @@ After installing it open a shell and change into the root-folder of the asset im
 If you want to know which build environment can be used on your platform just type 
 >`cmake` 
 
-in you console. It will show you a list will all supported build environment generators for your platform. You can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
+in your console. It will show you a list will all supported build environment generators for your platform. You can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
 ### I only need one loader, not the whole bunch
 ToDo!
 ### Optimize the size of the library
