@@ -1,0 +1,1 @@
+How to use normal-maps with the obj-format: http://computergraphicsguide.blogspot.de/2015/08/wavefront-obj-file-format-and-normal.html
