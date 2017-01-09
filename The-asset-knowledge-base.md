@@ -5,3 +5,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[FBX File format]]
 
 [[OpenGEX Format]]
+
+[[STL-Format]]
