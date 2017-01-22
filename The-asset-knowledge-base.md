@@ -7,3 +7,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[OpenGEX Format]]
 
 [[STL-Format]]
+
+[[X-File Format]]
