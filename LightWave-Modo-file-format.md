@@ -1,0 +1,1 @@
+See https://www.lightwave3d.com/lightwave_sdk/
