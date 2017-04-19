@@ -14,4 +14,4 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[MD3: Halflife file format]]
 
-[[LWO/LXO: LightWave Modo file format]]
+[[LightWave Modo file format]]
