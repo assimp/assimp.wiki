@@ -12,6 +12,6 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[X-File Format]]
 
-[[MD3: Halflife file format]]
+[[MD3: Quake file format]]
 
 [[LightWave Modo file format]]
