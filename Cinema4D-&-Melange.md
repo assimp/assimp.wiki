@@ -10,3 +10,7 @@ When generating the CMake files, use this command to set the flags and force an 
 `cmake -D ASSIMP_BUILD_NONFREE_C4D_IMPORTER=ON -G"Visual Studio 14 Win64" CMakeLists.txt`
 
 Then open your MSVC IDE and build normally. 
+
+## History
+
+The original version of the importer can be found [here](https://github.com/acgessler/assimp-cinema4d), written by  [https://github.com/acgessler](acgessler).
