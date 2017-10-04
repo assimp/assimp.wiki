@@ -7,6 +7,8 @@ https://github.com/taka-no-me/android-cmake/blob/master/android.toolchain.cmake 
 https://cmake.org/download/ <-CMake for generating projects<br>
 https://developer.android.com/studio/index.html <-Android SDK and NDK (required, you will also need to download the minimum Assimp Android API level, which is level 9)<br><br>
 
+The NDK version used to compile was r14b.
+
 Sorry for not posting the details, as I'm a little busy now, but basically, you will:<br>
 *Install the SDK and NDK (that are downloadable from Android Studio)<br>
 *Thats important to check if all Android SDK envoriment variables are configured (here I have: ANDROID_NDK, JAVA_HOME, JDK_ROOT, NDK_HOME, NDKROOT)<br>
