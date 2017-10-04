@@ -23,5 +23,5 @@ Sorry for not posting the details, as I'm a little busy now, but basically, you 
 *Type "Ninja" and press ENTER<br>
 *If everything is ok, Ninja will build "libassimp.so" inside project "Code" folder<br>
 
-To build the project for x86 architectures, you will have to change the toolchain "android.toolchain.cmake" file a little bit, as at least at my tests, CMake won´t find any valid x86 architecture. Make a backup of your file and rename. Replace the file contents by:<br>
-https://pastebin.com/pdbkttNR
+Here are the Toolchains I use for Android compiling on Windows (one for x86 architectures, and the another for armv7):
+https://drive.google.com/open?id=0ByIuTq27JG1qVjF4dDFSVW1tN2M
