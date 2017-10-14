@@ -15,3 +15,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[MD3: Quake 3 file format]]
 
 [[LightWave Modo file format]]
+
+[[IFC-Format]]
