@@ -17,3 +17,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[LightWave Modo file format]]
 
 [[IFC-Format]]
+
+[[X3D-Format]]
