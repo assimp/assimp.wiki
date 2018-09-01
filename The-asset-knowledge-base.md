@@ -19,3 +19,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[IFC-Format]]
 
 [[X3D-Format]]
+
+MDC-Format: https://github.com/acqu/wet-blender-mdc.git
