@@ -25,3 +25,8 @@ You can also disable all loader which are not in use for you by adding
 
 for each not used importer.
 You can also set the optimization for size and speed.
+
+### Animations
+## What is the offset matrix?
+World matrix of each node(with bone name) = inverse of offset matrix of that bone.
+Basically inverse of offset Matrix = world matrix of T pos.
