@@ -1,0 +1,1 @@
+Download spec. as Pdf: https://www.freecadweb.org/tracker/file_download.php?file_id=503&type=bug
