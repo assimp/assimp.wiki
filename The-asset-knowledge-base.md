@@ -6,6 +6,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[Blender format]]
 
+[[JT format]]
+
 [[Obj file format]]
 
 [[FBX File format]]
