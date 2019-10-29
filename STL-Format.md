@@ -1,1 +1,1 @@
-See https://en.wikipedia.org/wiki/STL_(file_format) to learn more abou the specification
+See https://en.wikipedia.org/wiki/STL_(file_format) to learn more about the specification
