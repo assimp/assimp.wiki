@@ -16,6 +16,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[The OFF-Format]]
 
+[[M3D-Format]]
+
 [[STL-Format]]
 
 [[X-File Format]]
