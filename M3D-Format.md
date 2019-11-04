@@ -1,0 +1,1 @@
+See https://gitlab.com/bztsrc/model3d/blob/master/docs/m3d_format.md
