@@ -16,15 +16,12 @@ If you want to know which build environment can be used on your platform just ty
 
 in your console. It will show you a list will all supported build environment generators for your platform. You can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
 ### I only need one loader, not the whole bunch
-ToDo!
+[[Configure CMake | Assimp CMake Options]] to disable unwanted importers.
+
 ### Optimize the size of the library
 At first you can strip the exported symbols:
 >`cmake CMakelists.txt -DASSIMP_BUILD_NO_EXPORT`
 
-You can also disable all loader which are not in use for you by adding
->`cmake CMakelists.txt -DASSIMP_BUILD_NO_X_IMPORTER`
-
-for each not used importer.
 You can also set the optimization for size and speed.
 
 ## Animations
