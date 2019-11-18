@@ -1,4 +1,3 @@
-# CMake options for Assimp
 ## Tests
 To disable tests:
 `SET (ASSIMP_BUILD_TESTS CACHE BOOL OFF)`
