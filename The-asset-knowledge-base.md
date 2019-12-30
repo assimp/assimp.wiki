@@ -2,6 +2,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[3MF]]
 
+[[MDL Half Life 1 Format]]
+
 [[AMF: The Additive Manufactoring Format]]
 
 [[Blender format]]
