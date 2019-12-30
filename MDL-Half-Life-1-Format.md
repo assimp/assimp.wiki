@@ -1,0 +1,1 @@
+See https://github.com/malortie/assimp/wiki/MDL:-Half-Life-1-file-format
