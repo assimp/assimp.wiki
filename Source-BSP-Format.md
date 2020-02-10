@@ -1,0 +1,1 @@
+See https://developer.valvesoftware.com/wiki/Source_BSP_File_Format
