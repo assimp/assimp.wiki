@@ -15,8 +15,13 @@ If you want to know which build environment can be used on your platform just ty
 >`cmake` 
 
 in your console. It will show you a list will all supported build environment generators for your platform. You can find more at [CMake Documentation Side](http://www.cmake.org/documentation/).
+
 ### I only need one loader, not the whole bunch
 [[Configure CMake | Assimp CMake Options]] to disable unwanted importers.
+
+## Common questions
+### Increased number of vertices
+Please check https://www.gamedev.net/forums/topic/633306-assimp-number-of-vertices/
 
 ### Optimize the size of the library
 At first you can strip the exported symbols:
