@@ -1,0 +1,1 @@
+Just check https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html
