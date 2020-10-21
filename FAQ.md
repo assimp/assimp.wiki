@@ -32,4 +32,4 @@ You can also set the optimization for size and speed.
 ## Animations
 ### What is the offset matrix?
 World matrix of each node(with bone name) = inverse of offset matrix of that bone.
-Basically inverse of offset Matrix = world matrix of T pos.
+Basically inverse of offset Matrix = world matrix of T pos. Also check the following explanation: [Question about mOffsetMatrix.](Discussion about Offset-Matrices)
