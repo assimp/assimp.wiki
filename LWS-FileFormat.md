@@ -1,0 +1,1 @@
+Just check : https://documentation.help/LightWave/lwsc.html
