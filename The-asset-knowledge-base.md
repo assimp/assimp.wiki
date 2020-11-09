@@ -37,3 +37,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 MDC-Format: https://github.com/acqu/wet-blender-mdc.git
 
 [[Source-BSP-Format]]
+
+[[LWS-FileFormat]]
