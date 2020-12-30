@@ -42,4 +42,4 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[LWS-FileFormat]]
 
 # Not supported file formats:
-https://info.vercator.com/blog/what-are-the-most-common-3d-point-cloud-file-formats-and-how-to-solve-interoperability-issues
+[https://info.vercator.com/blog/what-are-the-most-common-3d-point-cloud-file-formats-and-how-to-solve-interoperability-issues](Point-Cloud data-format information)
