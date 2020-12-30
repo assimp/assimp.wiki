@@ -1,4 +1,5 @@
-A collection of stuff we learned about the several file formats and their pitfalls.
+# Information about supported file-formats
+A collection of stuff we learned about the several file formats and their pitfalls of supported file-formats
 
 [[3MF]]
 
@@ -39,3 +40,6 @@ MDC-Format: https://github.com/acqu/wet-blender-mdc.git
 [[Source-BSP-Format]]
 
 [[LWS-FileFormat]]
+
+# Not supported file formats:
+https://info.vercator.com/blog/what-are-the-most-common-3d-point-cloud-file-formats-and-how-to-solve-interoperability-issues
