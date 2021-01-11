@@ -3,9 +3,9 @@ Android compilation is a bit troublesome.<br><br>
 If you're on Windows, you can compile Assimp using these:<br><br>
 
 * https://ninja-build.org/ <-Ninja for building<br>
-* https://github.com/taka-no-me/android-cmake/blob/master/android.toolchain.cmake <-Toolchain for Android compilation<br>
 * https://cmake.org/download/ <-CMake for generating projects<br>
 * https://developer.android.com/studio/index.html <-Android SDK and NDK (required, you will also need to download the minimum Assimp Android API level, which is level 9)<br><br>
+* Toolchain file located at: <NDK>/build/cmake/android.toolchain.cmake
 
 The NDK version used to compile was r14b.
 
