@@ -7,3 +7,5 @@ This is the official [Open Asset Import Library](http://assimp.sourceforge.net/)
 [[Android compilation on Windows (Quick overview)]]
 
 [[The Asset-Knowledge-Base]]
+
+[[External resources]]
