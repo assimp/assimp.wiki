@@ -28,6 +28,8 @@ At first you can strip the exported symbols:
 >`cmake CMakelists.txt -DASSIMP_BUILD_NO_EXPORT`
 
 You can also set the optimization for size and speed.
+## How to get the bounding boxes of the meshes?
+Just check https://stackoverflow.com/questions/74311717/how-to-get-the-models-max-x-y-z-withing-loading-model-by-assimp
 
 ## Animations
 ### What is the offset matrix?
