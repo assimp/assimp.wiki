@@ -35,5 +35,5 @@ Just check https://stackoverflow.com/questions/74311717/how-to-get-the-models-ma
 ### What is the offset matrix?
 World matrix of each node(with bone name) = inverse of offset matrix of that bone.
 Basically inverse of offset Matrix = world matrix of T pos. Also check the following tutorials and explanations:
-* [http://ogldev.atspace.co.uk/www/tutorial38/tutorial38.html](Great Assimp Animation tutorial)
-* [https://stackoverflow.com/questions/40807524/skeletal-animation-how-to-manually-derive-assimp-bone-offset-matrix](Another assimp offset matrix discussion)
+* [Great Assimp Animation tutorial](https://ogldev.org/www/tutorial38/tutorial38.html)
+* [Another assimp offset matrix discussion](https://stackoverflow.com/questions/40807524/skeletal-animation-how-to-manually-derive-assimp-bone-offset-matrix)
