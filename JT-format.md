@@ -1,1 +1,1 @@
-Download spec. as Pdf: https://www.freecadweb.org/tracker/file_download.php?file_id=503&type=bug
+Download spec. as Pdf:https://community.sw.siemens.com/s/article/jt-file-format-reference
