@@ -13,6 +13,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[BVH-Format]]
 
+[BSP-Format](https://hlbsp.sourceforge.net/index.php?content=bspdef)
+
 [IQM format](https://forum.zdoom.org/viewtopic.php?t=76690)
 
 [[JT format]]
