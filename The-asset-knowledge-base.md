@@ -39,7 +39,7 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [NFF-Format](https://webhome.cs.uvic.ca/~hausi/405/M98/lab4/nff.htm)
 
-[PLY-Formal](https://paulbourke.net/dataformats/ply/#:~:text=The%20typical%20information%20in%20a,commonly%20associated%20with%20vertex%20elements.)
+[PLY-Format](https://paulbourke.net/dataformats/ply/#:~:text=The%20typical%20information%20in%20a,commonly%20associated%20with%20vertex%20elements.)
 
 [[STL-Format]]
 
