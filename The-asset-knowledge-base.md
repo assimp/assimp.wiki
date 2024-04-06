@@ -3,6 +3,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[3MF]]
 
+[Alembic-Format](https://en.wikipedia.org/wiki/Alembic_(computer_graphics))
+
 [[MDL Half Life 1 Format]]
 
 [[AMF: The Additive Manufactoring Format]]
