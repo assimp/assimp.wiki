@@ -33,6 +33,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [MDL-Format](http://tfc.duke.free.fr/coding/mdl-specs-en.html)
 
+[Kilkshape 3D](https://sappersblog.blogspot.com/2014/08/milkshape-3d-185-ms3d-file-format.html)
+
 [[STL-Format]]
 
 [[X-File Format]]
