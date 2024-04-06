@@ -49,9 +49,9 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [Quick3D-Format](http://www.quick3d.com/)
 
-[[STL-Format]]
+[RAW-Format](https://docs.aws.amazon.com/sagemaker/latest/dg/sms-point-cloud-raw-data-types.html)
 
-[[X3D-Format]]
+[[STL-Format]]
 
 [[Source-BSP-Format]]
 
