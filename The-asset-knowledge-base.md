@@ -39,6 +39,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [NFF-Format](https://webhome.cs.uvic.ca/~hausi/405/M98/lab4/nff.htm)
 
+[OFF-Format](https://shape.cs.princeton.edu/benchmark/documentation/off_format.html)
+
 [[STL-Format]]
 
 [[X-File Format]]
