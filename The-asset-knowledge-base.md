@@ -47,7 +47,7 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [PLY-Format](https://paulbourke.net/dataformats/ply/#:~:text=The%20typical%20information%20in%20a,commonly%20associated%20with%20vertex%20elements.)
 
-[Quick3D-Format]("http://www.quick3d.com/)
+[Quick3D-Format](http://www.quick3d.com/)
 
 [[STL-Format]]
 
