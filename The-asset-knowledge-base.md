@@ -29,6 +29,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [MD5-Format](http://tfc.duke.free.fr/coding/md5-specs-en.html)
 
+[MDC Return to Castle Wolfenstein Format](https://mino-git.github.io/rtcw-wet-blender-model-tools/publications/MDSFileFormat.html)
+
 [[STL-Format]]
 
 [[X-File Format]]
