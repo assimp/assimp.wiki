@@ -35,7 +35,9 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [MDL-Format](http://tfc.duke.free.fr/coding/mdl-specs-en.html)
 
-[Kilkshape 3D](https://sappersblog.blogspot.com/2014/08/milkshape-3d-185-ms3d-file-format.html)
+[Milkshape 3D](https://sappersblog.blogspot.com/2014/08/milkshape-3d-185-ms3d-file-format.html)
+
+[NFF-Format](https://webhome.cs.uvic.ca/~hausi/405/M98/lab4/nff.htm)
 
 [[STL-Format]]
 
