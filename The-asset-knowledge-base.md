@@ -31,6 +31,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [MDC Return to Castle Wolfenstein Format](https://mino-git.github.io/rtcw-wet-blender-model-tools/publications/MDSFileFormat.html)
 
+[MDL Format](http://tfc.duke.free.fr/coding/mdl-specs-en.html)
+
 [[STL-Format]]
 
 [[X-File Format]]
