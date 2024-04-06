@@ -59,4 +59,6 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [USD-Format](https://en.wikipedia.org/wiki/Universal_Scene_Description)
 
+[[X3D-Format]]
+
 [[X-File Format]]
