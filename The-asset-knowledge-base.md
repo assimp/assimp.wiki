@@ -17,19 +17,17 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [IQM format](https://forum.zdoom.org/viewtopic.php?t=76690)
 
-[[JT format]]
+[[IFC-Format]]
 
-[[Obj file format]]
+[[JT format]]
 
 [[FBX File format]]
 
-[[OpenGEX Format]]
-
-[[The OFF-Format]]
+[[LightWave Modo file format]]
 
 [MD2-Format](http://tfc.duke.free.fr/coding/md2-specs-en.html)
 
-[[M3D-Format]]
+[[MD3: Quake 3 file format]]
 
 [MD5-Format](http://tfc.duke.free.fr/coding/md5-specs-en.html)
 
@@ -41,17 +39,17 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [NFF-Format](https://webhome.cs.uvic.ca/~hausi/405/M98/lab4/nff.htm)
 
+[[Obj file format]]
+
+[[OpenGEX Format]]
+
+[[OFF-Format]]
+
 [PLY-Format](https://paulbourke.net/dataformats/ply/#:~:text=The%20typical%20information%20in%20a,commonly%20associated%20with%20vertex%20elements.)
 
+[Quick3D-Format]("http://www.quick3d.com/)
+
 [[STL-Format]]
-
-[[X-File Format]]
-
-[[MD3: Quake 3 file format]]
-
-[[LightWave Modo file format]]
-
-[[IFC-Format]]
 
 [[X3D-Format]]
 
@@ -60,3 +58,5 @@ A collection of stuff we learned about the several file formats and their pitfal
 [[LWS-FileFormat]]
 
 [USD-Format](https://en.wikipedia.org/wiki/Universal_Scene_Description)
+
+[[X-File Format]]
