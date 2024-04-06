@@ -11,6 +11,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[BVH-Format]]
 
+[IQM format](https://forum.zdoom.org/viewtopic.php?t=76690)
+
 [[JT format]]
 
 [[Obj file format]]
