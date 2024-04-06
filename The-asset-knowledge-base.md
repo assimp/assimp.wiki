@@ -27,6 +27,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[M3D-Format]]
 
+[MD5-Format](http://tfc.duke.free.fr/coding/md5-specs-en.html)
+
 [[STL-Format]]
 
 [[X-File Format]]
