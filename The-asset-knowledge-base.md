@@ -43,7 +43,7 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[OpenGEX Format]]
 
-[[OFF Format]]
+[[The OFF Format]]
 
 [PLY-Format](https://paulbourke.net/dataformats/ply/#:~:text=The%20typical%20information%20in%20a,commonly%20associated%20with%20vertex%20elements.)
 
