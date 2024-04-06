@@ -25,6 +25,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[LightWave Modo file format]]
 
+[[LWS-FileFormat]]
+
 [MD2-Format](http://tfc.duke.free.fr/coding/md2-specs-en.html)
 
 [[MD3: Quake 3 file format]]
@@ -55,7 +57,7 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[Source-BSP-Format]]
 
-[[LWS-FileFormat]]
+[Treeagen-Format](http://www.planetside.co.uk/terragen/dev/tgterrain.html#chunks)
 
 [USD-Format](https://en.wikipedia.org/wiki/Universal_Scene_Description)
 
