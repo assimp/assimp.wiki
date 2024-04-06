@@ -23,6 +23,8 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[The OFF-Format]]
 
+[MD2-Format](http://tfc.duke.free.fr/coding/md2-specs-en.html)
+
 [[M3D-Format]]
 
 [[STL-Format]]
