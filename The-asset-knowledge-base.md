@@ -13,7 +13,7 @@ A collection of stuff we learned about the several file formats and their pitfal
 
 [[BVH-Format]]
 
-[[COB-Format]]
+[[COB‐Format]]
 
 [BSP-Format](https://hlbsp.sourceforge.net/index.php?content=bspdef)
 
