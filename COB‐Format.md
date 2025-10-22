@@ -1,0 +1,1 @@
+See [NeHe-Tutorial](https://nehe.gamedev.net/article/reading_simple_data_from_a_caligari_truespace_file/27001/)
